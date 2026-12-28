@@ -1,0 +1,1 @@
+# king-mahjong-support
